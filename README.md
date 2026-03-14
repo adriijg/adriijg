@@ -1,4 +1,4 @@
-# ¡Hola! Soy [Tu Nombre] 👋 
+# ¡Hola! Soy Adri 👋 
 
 ### 🚀 Desarrollador Multiplataforma (DAM) | Full Stack Junior
 Finalizando mi formación en **Desarrollo de Aplicaciones Multiplataforma (2º DAM)**. Me apasiona resolver problemas complejos, ya sea en el backend, en dispositivos móviles o incluso creando mecánicas de juego.
@@ -51,7 +51,7 @@ Finalizando mi formación en **Desarrollo de Aplicaciones Multiplataforma (2º D
 ---
 
 ### 📫 Contacto
-- 💼 **LinkedIn:** [Tu Perfil]
-- 📧 **Email:** [Tu Correo]
+- 💼 **LinkedIn:** [[adriijg]](https://www.linkedin.com/in/adriijg/)
+- 📧 **Email:** adrianjunquera@hotmail.es
 
 ⚡ *Dato curioso: Me muevo con la misma soltura entre punteros de Java que diseñando niveles en Godot.*
